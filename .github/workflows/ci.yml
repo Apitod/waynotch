@@ -32,32 +32,18 @@ jobs:
         run: python -m pytest -q
 
   gui-import-smoke:
-    # Ensures the GTK modules still import with a real toolkit present; the
-    # unit tests deliberately avoid importing gi.
+    # The unit tests intentionally avoid `gi`; this job proves the GTK modules
+    # still import with a real toolkit, using the distro interpreter so that
+    # apt-installed PyGObject is visible.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
 
       - name: Install GTK4 and PyGObject
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            python3-gi gir1.2-gtk-4.0 libgirepository1.0-dev \
-            python3-venv xvfb
+            python3-gi gir1.2-gtk-4.0 xvfb
 
       - name: Import UI modules under Xvfb
-        run: |
-          python3 - <<'EOF'
-          import gi
-          gi.require_version("Gtk", "4.0")
-          gi.require_version("Gdk", "4.0")
-          import waynotch.app  # noqa: F401
-          import waynotch.ui.island  # noqa: F401
-          import waynotch.backends.mpris  # noqa: F401
-          import waynotch.backends.system  # noqa: F401
-          print("GTK modules import cleanly")
-          EOF
+        run: xvfb-run --auto-servernum python3 tools/smoke_import.py
