@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "waynotch"
+version = "0.1.0"
+description = "A native, dependency-light Dynamic Island HUD for Wayland compositors (Hyprland first)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "waynotch contributors" }]
+keywords = ["wayland", "hyprland", "dynamic-island", "gtk4", "layer-shell", "hud"]
+classifiers = [
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Desktop Environment :: Window Managers",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+waynotch = "waynotch.app:main"
+
+[project.urls]
+Homepage = "https://github.com/waynotch/waynotch"
+
+[tool.hatch.build.targets.wheel]
+packages = ["waynotch"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,42 @@
+# waynotch — example configuration
+# Copy to ~/.config/waynotch/config.toml and edit. Every key is optional;
+# anything omitted falls back to the default shown here.
+
+[appearance]
+# Gap between the top screen edge and the island, in pixels.
+margin_top = 8
+
+# Size of the collapsed capsule. Width is a minimum: the capsule grows
+# with the content it has to show and ellipsises long track titles.
+capsule_width = 150
+capsule_height = 30
+
+# Size of the expanded control centre.
+card_width = 380
+card_height = 300
+
+corner_radius = 18
+
+# Monitor index for the surface. -1 = let the compositor decide (focused output).
+monitor = -1
+
+[behaviour]
+# Delay before expanding on hover, and before collapsing after leaving.
+hover_delay_ms = 120
+collapse_delay_ms = 420
+
+# Spring tuning: higher stiffness = faster, lower damping = bouncier.
+spring_stiffness = 420.0
+spring_damping = 40.0
+
+# Set to false for instant size changes (also available as --no-anim).
+animate = true
+
+[modules]
+clock = true
+media = true
+battery = true
+workspaces = true
+volume = true
+brightness = true
+notifications = true

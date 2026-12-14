@@ -1,0 +1,309 @@
+/* waynotch — dark, flat, no gradients. Tuned for a 30px pill and a 380px card. */
+
+window.notch-window {
+  background-color: transparent;
+}
+
+.island {
+  background-color: #0e0e12;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 18px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.45);
+  padding: 0;
+}
+
+/* ----------------------------- micro pill ----------------------------- */
+
+.capsule {
+  padding: 0 12px;
+}
+
+.pill-label {
+  color: #f2f2f7;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pill-battery {
+  color: #9a9aa2;
+  font-size: 11px;
+  font-weight: 600;
+  font-feature-settings: "tnum";
+}
+
+.pill-battery.low {
+  color: #f0b429;
+}
+
+.pill-battery.critical {
+  color: #ff453a;
+}
+
+.pill-battery.charging {
+  color: #30d158;
+}
+
+.ws-box {
+  padding-right: 2px;
+}
+
+.ws-dot {
+  color: #5e5e66;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 0 2px;
+}
+
+.ws-dot.occupied {
+  color: #a1a1aa;
+}
+
+.ws-dot.active {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+  padding: 0 4px;
+}
+
+/* ------------------------- expanded card ------------------------------ */
+
+.card {
+  padding: 12px 14px;
+}
+
+.card-header {
+  padding-bottom: 2px;
+}
+
+.card-title {
+  color: #f2f2f7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.card-close {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  border: none;
+  color: #8e8e93;
+  min-width: 22px;
+  min-height: 22px;
+  border-radius: 50%;
+}
+
+.card-close:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+  color: #ffffff;
+}
+
+.card-nav {
+  padding-top: 2px;
+}
+
+.nav-btn {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  border: none;
+  color: #6e6e76;
+  min-width: 26px;
+  min-height: 22px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.nav-btn:hover {
+  color: #d1d1d6;
+  background-color: rgba(255, 255, 255, 0.07);
+}
+
+.nav-btn.active {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.13);
+}
+
+.page {
+  padding-top: 4px;
+}
+
+/* ------------------------------ media --------------------------------- */
+
+.art {
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.media-title {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.media-artist {
+  color: #8e8e93;
+  font-size: 11px;
+}
+
+.media-progress trough {
+  min-height: 3px;
+  border-radius: 2px;
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+.media-progress progress {
+  min-height: 3px;
+  border-radius: 2px;
+  background-color: #f2f2f7;
+}
+
+.media-time {
+  color: #6e6e76;
+  font-size: 10px;
+  font-feature-settings: "tnum";
+}
+
+.transport {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  border: none;
+  color: #d1d1d6;
+  min-width: 30px;
+  min-height: 28px;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+.transport:hover {
+  background-color: rgba(255, 255, 255, 0.09);
+  color: #ffffff;
+}
+
+.transport-primary {
+  background-color: rgba(255, 255, 255, 0.12);
+  background-image: none;
+  box-shadow: none;
+  border: none;
+  color: #ffffff;
+  min-width: 38px;
+  min-height: 38px;
+  border-radius: 50%;
+  font-size: 15px;
+}
+
+.transport-primary:hover {
+  background-color: rgba(255, 255, 255, 0.20);
+}
+
+.seek-btn {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: #8e8e93;
+  border-radius: 8px;
+  padding: 2px 10px;
+  font-size: 10px;
+}
+
+.seek-btn:hover {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+/* ------------------------------ system -------------------------------- */
+
+.sys-label {
+  color: #8e8e93;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.sys-row {
+  color: #e5e5ea;
+  font-size: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 10px;
+  padding: 7px 10px;
+}
+
+.sys-slider trough {
+  min-height: 4px;
+  border-radius: 2px;
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+.sys-slider highlight {
+  min-height: 4px;
+  border-radius: 2px;
+  background-color: #f2f2f7;
+}
+
+.sys-slider slider {
+  background-color: #ffffff;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  border-radius: 50%;
+}
+
+.sys-btn {
+  background-color: rgba(255, 255, 255, 0.07);
+  background-image: none;
+  box-shadow: none;
+  border: none;
+  color: #e5e5ea;
+  border-radius: 9px;
+  padding: 4px 14px;
+  font-size: 11px;
+}
+
+.sys-btn:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+/* ---------------------------- workspaces ------------------------------ */
+
+.ws-grid {
+  margin-top: 2px;
+}
+
+.ws-btn {
+  background-color: rgba(255, 255, 255, 0.05);
+  background-image: none;
+  box-shadow: none;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #8e8e93;
+  border-radius: 9px;
+  min-width: 44px;
+  min-height: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ws-btn.occupied {
+  color: #d1d1d6;
+}
+
+.ws-btn.active {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.30);
+  color: #ffffff;
+}
+
+.ws-btn:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.hint {
+  color: #5e5e66;
+  font-size: 10px;
+  padding-top: 2px;
+}
