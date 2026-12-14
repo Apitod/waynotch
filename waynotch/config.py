@@ -127,7 +127,7 @@ def default_config_text(cfg: Config | None = None) -> str:
     cfg = cfg or Config()
     lines = [
         "# waynotch configuration",
-        "# Docs: https://github.com/waynotch/waynotch#configuration",
+        "# Docs: https://github.com/Apitod/waynotch#configuration",
         "",
         "[appearance]",
         f"margin_top = {cfg.appearance.margin_top}",

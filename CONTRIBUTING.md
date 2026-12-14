@@ -6,7 +6,7 @@ expect a response within a few days, and expect review comments about tests.
 ## Quick start
 
 ```bash
-git clone https://github.com/waynotch/waynotch.git
+git clone https://github.com/Apitod/waynotch.git
 cd waynotch
 python3 -m venv .venv && . .venv/bin/activate
 pip install -e '.[dev]'

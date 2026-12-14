@@ -77,7 +77,7 @@ sudo apt install python3-gi gir1.2-gtk-4.0 libgtk4-layer-shell0
 ## Install
 
 ```bash
-git clone https://github.com/waynotch/waynotch.git
+git clone https://github.com/Apitod/waynotch.git
 cd waynotch
 ./install.sh            # installs into ~/.local
 ```
